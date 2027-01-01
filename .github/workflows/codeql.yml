@@ -12,6 +12,6 @@ on:
 
 jobs:
   analyze-java:
-    uses: coveo/public-actions/.github/workflows/java-maven-openjdk11-codeql.yml@230871ba17b7387ca26fd3a2ce5c409f657880cf # main
+    uses: coveo/public-actions/.github/workflows/java-maven-openjdk11-codeql.yml@604a38d7f0fe130cecf56587b2d9367602229d48 # main
     with:
       runs-on: '"ubuntu-latest"'
